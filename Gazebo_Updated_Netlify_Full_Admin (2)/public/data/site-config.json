@@ -1,0 +1,28 @@
+{
+  "brand": {
+    "nameEn": "GAZEBO CAFÉ & RESTAURANT",
+    "nameAr": "مطعم ومقهى جازيبو",
+    "hotelEn": "Golden Tulip Al Khobar Hotel",
+    "hotelAr": "فندق جولدن توليب الخبر",
+    "cityEn": "Al Khobar - Opposite Lulu | Saudi Arabia",
+    "cityAr": "الخبر - أمام لولو | المملكة العربية السعودية"
+  },
+  "location": {
+    "googleMapsUrl": "https://maps.app.goo.gl/hghYMiVqQTAzYia16",
+    "embedQuery": "Golden+Tulip+Al+Khobar+Hotel+Saudi+Arabia"
+  },
+  "contact": {
+    "phone": "",
+    "whatsapp": ""
+  },
+  "social": {
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "snapchat": ""
+  },
+  "analytics": {
+    "ga4MeasurementId": "",
+    "metaPixelId": ""
+  }
+}

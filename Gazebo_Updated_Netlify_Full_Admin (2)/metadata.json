@@ -1,0 +1,6 @@
+{
+  "name": "Gazebo Café & Restaurant | Golden Tulip Al Khobar",
+  "description": "مطعم ومقهى جازيبو في فندق جولدن توليب الخبر – الخبر - أمام لولو، المملكة العربية السعودية. قائمة الطعام التفاعلية، الأجواء الفندقية الراقية، ومعرض الصور.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,44 @@
+{
+  "visible": true,
+  "items": [
+    {
+      "id": "buffet-table",
+      "image": "/media/buffet-spread.webp",
+      "tagAr": "تجربة المذاق",
+      "tagEn": "Culinary Experience",
+      "titleAr": "بوفيه وأطباق متنوعة على طاولة واحدة",
+      "titleEn": "Diverse Buffet & Kitchen Selections",
+      "descriptionAr": "تشكيلة متجددة من السلطات الطازجة والمقبلات والأطباق المعدة بعناية في مطبخ جازيبو.",
+      "descriptionEn": "A curated spread of fresh salads, appetizers, and kitchen dishes prepared fresh at Gazebo.",
+      "ctaAr": "استكشف القائمة",
+      "ctaEn": "Explore Menu",
+      "href": "#menu"
+    },
+    {
+      "id": "coffee-moments",
+      "image": "/media/gazebo-lounge-wide.webp",
+      "tagAr": "جلسات الضيافة",
+      "tagEn": "Lounge Hospitality",
+      "titleAr": "قهوتك ولحظاتك أجمل في ردهة جولدن توليب",
+      "titleEn": "Signature Coffee & Dessert Moments",
+      "descriptionAr": "جلسات هادئة وإضاءة دافئة للقاءات الأصدقاء والعائلة واجتماعات العمل في الخبر - أمام لولو.",
+      "descriptionEn": "Warm lighting and refined seating crafted for friends, families, and business gatherings in Al Khobar opposite Lulu.",
+      "ctaAr": "احجز أو تواصل معنا",
+      "ctaEn": "Inquire With Us",
+      "href": "#contact"
+    },
+    {
+      "id": "shisha-lounge-experience",
+      "image": "/media/shisha-lounge.webp",
+      "tagAr": "تتوفر كل النكهات · +18",
+      "tagEn": "All Flavors Available · 18+",
+      "titleAr": "الأرجيلة في أجواء مسائية راقية — تتوفر كل النكهات",
+      "titleEn": "Shisha Lounge Experience — All Flavors Available",
+      "descriptionAr": "جلسة راقية بأجواء مميزة مع توفر جميع النكهات مقابل 40 ر.س في الصالة المخصصة.",
+      "descriptionEn": "Signature lounge seating with all flavors available for 40 SAR in designated areas (18+).",
+      "ctaAr": "استعرض القائمة",
+      "ctaEn": "View Menu",
+      "href": "#menu"
+    }
+  ]
+}
